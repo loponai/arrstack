@@ -6,7 +6,7 @@ SparkBox installs Jellyfin, Sonarr, Radarr, Prowlarr, Bazarr, Seerr and a downlo
 
 **Website, downloads and guides: [tomsparkbox.com](https://tomsparkbox.com)**
 
-![The SparkBox dashboard in the Theater theme: a cinema style home screen with continue watching, recently added posters and your apps](images/theater-overview.jpg)
+![SparkBox: an automated home media server in one command. Three dashboard themes shown side by side, with continue watching, recently added posters and app health](images/hero.png)
 
 *Shown: the Theater theme, one of the dashboard themes that come with SparkBox Legend.*
 
@@ -23,6 +23,8 @@ On Windows 10 or 11, or on an Apple silicon Mac, use the installer from [tomspar
 ## What it sets up
 
 ### An automated media server
+
+![What happens after someone clicks Request: Seerr takes the request, Prowlarr searches, qBittorrent or SABnzbd downloads behind a VPN, Radarr and Sonarr name and file it, Jellyfin plays it](images/how-it-works.png)
 
 Someone in the house opens the request page, searches for a movie or a show and clicks Request. From there the apps pass the job along by themselves until it appears in Jellyfin with its poster, ready to play on a TV, a phone or a browser.
 
@@ -58,6 +60,8 @@ More than 70 apps are one click each from the dashboard's App Store, for example
 ### One dashboard
 
 ![The SparkBox dashboard overview, showing app health, running containers and VPN status](images/dashboard-overview.png)
+
+![Twelve of the SparkBox dashboard looks in a grid. SparkBox Legend comes with 13](images/looks.png)
 
 The dashboard shows what is running and what is healthy, installs and removes apps, applies updates and runs backups. SparkBox connects the apps, backs them up and keeps them updated.
 
