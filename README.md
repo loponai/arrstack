@@ -106,7 +106,7 @@ Comparisons:
 
 ## About this page and the code
 
-This repository is the public page for SparkBox. It holds no source code, and SparkBox is not an open source project. The apps it installs are the upstream projects, unmodified, and most of them are open source. The credit for those apps belongs to their maintainers.
+This repository is the public page for SparkBox. It holds no source code, and SparkBox is not an open source project. SparkBox is a full time job, not a weekend project: it has had 1,200+ updates since April, a lot of them straight from people's bug reports and support tickets, and the troubleshooting knowledge built from those reports is our own. Keeping the code closed is what pays for that work. The apps it installs are the upstream projects, unmodified, and most of them are open source. The credit for those apps belongs to their maintainers.
 
 SparkBox grew out of the manual Docker Compose stack from Tom Spark's video, which used to live in this repository. SparkBox now does that setup for you, so the manual files have been retired.
 
